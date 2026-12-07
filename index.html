@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReFuture Summit 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE occasion: a national summit website, confident and warm, government-credible
+   IDEA the confluence at Kanniyakumari: sea, land and sun from the summit logo, a loop that closes
+   PICTURE the summit's own seafront scene (bins, nets, repair, Vivekananda Rock) framed large in the hero
+   COLOUR logo green field, sea blue support, sunrise orange accent for actions; white ground, deep green at night
+   TYPE Outfit 800 display + Inter text
+   LAYOUT laptop: title and actions over green, scene to the right, figures under; phone: title, scene, actions */
+:root{color-scheme:light dark;--bg:light-dark(#fbfcfa,#061a17);--ink:light-dark(#0c2b27,#e7f2ee);--soft:light-dark(#4a5f5a,#a7c1ba);--green:#076b4d;--green2:light-dark(#e6f3ed,#0b2a24);--sea:light-dark(#127fa6,#56c0e3);--sun:#e8901f;--card:light-dark(#ffffff,#0c2622);--line:light-dark(#d8e5df,#1d3e37)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,46px)}h3{font-size:21px}
+p{margin:0}a{color:inherit}img{max-width:100%;display:block}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--soft);max-width:62ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px;font-family:inherit}
+.btn.sun{background:var(--sun);color:#1d1203}.btn.line{border-color:currentColor;background:transparent}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Outfit;font-weight:800;font-size:18px}
+.brand img{width:38px;height:38px}.brand span b{color:var(--green)}
+.links{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto;font-size:15px}
+.links a{text-decoration:none;padding:8px 2px;color:var(--soft)}.links a:hover{color:var(--ink)}
+.nav .btn{min-height:42px}
+@media(max-width:900px){.links{display:none}.nav .btn{margin-left:auto}}
+</style>
+<style>
+.host{background:#fff;color:#0c2b27;border-bottom:3px solid var(--sun)}
+.host .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:6px max(5vw,16px)}
+.host img{height:60px;width:auto}
+.host p{font-size:15px;text-align:right}.host p b{display:block;font-family:Outfit;font-size:17px;color:#076b4d}
+@media(max-width:560px){.host .wrap{justify-content:center}.host img{height:50px}.host p{text-align:center}}
+</style>
+<div class="host"><div class="wrap"><img src="district.png" alt="Government of Tamil Nadu emblem – Kanniyakumari District"><p>Hosted by<b>District Rural Development Agency (DRDA), Kanniyakumari</b></p></div></div>
+<header class="nav"><div class="wrap">
+<a class="brand" href="#top"><img src="mark.png" alt=""><span><b>Re</b>Future Summit 2027</span></a>
+<nav class="links" aria-label="Sections"><a href="#why">Why it matters</a><a href="#programme">Programme</a><a href="#compete">Competitions</a><a href="#expo">Expo</a><a href="#passes">Passes</a><a href="#venue">Venue</a><a href="#faq">FAQ</a></nav>
+<a class="btn sun" href="#register">Register</a>
+</div></header>
+
+<style>
+.hero{background:var(--green);color:#fff;padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,5.6vw,72px);font-weight:800}
+.hero h1 em{font-style:normal;display:block;font-size:.5em;font-weight:500;letter-spacing:0;margin-top:14px;color:#d9f2e8;line-height:1.25}
+.when{display:flex;flex-wrap:wrap;gap:10px 24px;margin:26px 0;font-size:17px}
+.when div{display:flex;flex-direction:column}.when small{color:#bfe6d8;font-size:14px}.when b{font-size:19px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}.hero .btn.line{color:#fff}
+.scene{position:relative;align-self:stretch;margin-top:clamp(24px,4vw,56px)}
+.scene>img:first-child{height:100%;min-height:380px;aspect-ratio:auto!important;object-position:50% 45%}
+.scene img{border-radius:28px 28px 0 0;width:100%;aspect-ratio:858/700;object-fit:cover;object-position:50% 10%}
+.scene .badge{aspect-ratio:auto;object-fit:contain;height:auto;position:absolute;left:-18px;top:22px;background:#fff;border-radius:20px;padding:10px;box-shadow:0 8px 24px #0003;width:110px}
+.count{display:grid;grid-template-columns:repeat(4,auto);gap:4px 18px;justify-content:start;margin-top:26px}
+.count b{font:800 clamp(28px,3vw,38px)/1 Outfit;font-variant-numeric:tabular-nums}.count span{font-size:13px;color:#bfe6d8}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.scene{order:2}.scene .badge{left:12px;width:84px}.scene>img:first-child{height:auto;min-height:0;aspect-ratio:858/700!important}.scene{margin-top:0}}
+</style>
+<section class="band hero" id="top"><div class="wrap">
+<div style="padding-bottom:clamp(32px,5vw,72px)">
+<h1>Kanniyakumari ReFuture Summit 2027<em>National Summit on Cleanliness, Sanitation, Waste Management and Circular Economy</em></h1>
+<div class="when"><div><small>Hosted by</small><b>DRDA, Kanniyakumari</b></div><div><small>Dates</small><b>28–30 January 2027</b></div><div><small>Venue</small><b>Rohini College of Engineering and Technology, Anjugramam, Kanniyakumari</b></div></div>
+<div class="acts"><a class="btn sun" href="#register" data-tab="delegate">Register as delegate</a><a class="btn line" href="#compete">Enter a competition</a><a class="btn line" href="#register" data-tab="expo">Book an expo stall</a></div>
+<div class="count" id="count" aria-live="off"><b id="cd">–</b><b id="ch">–</b><b id="cm">–</b><b id="cs">–</b><span>days</span><span>hours</span><span>minutes</span><span>seconds</span></div>
+</div>
+<div class="scene"><img src="scene.jpg" alt="Kanniyakumari seafront with segregation bins, a sanitation worker, net recycling and a repair workshop, Vivekananda Rock Memorial and Thiruvalluvar Statue at sunrise"><img class="badge" src="logo.png" alt="Kanniyakumari ReFuture Summit 2027 logo"></div>
+</div></section>
+
+<style>
+.partners{background:#fff;color:#0c2b27;border-top:1px solid #e3ece8;border-bottom:1px solid #e3ece8;overflow:hidden;padding:18px 0}
+.ptrack{display:flex;width:max-content;animation:marq 32s linear infinite}
+.partners:hover .ptrack{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+.pset{display:flex;align-items:center;gap:72px;padding-right:72px}
+.pi{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
+.pi small{font-size:13px;color:#4a5f5a;font-weight:600}
+.pi img{height:58px;width:auto}
+.pi.yi img{height:46px}
+.pdot{width:8px;height:8px;border-radius:50%;background:var(--sun);flex:none}
+</style>
+<section class="partners" aria-label="Host and partners">
+<div class="ptrack" id="ptrack"><div class="pset">
+<div class="pi"><small>Hosted by</small><img src="district.png" alt="DRDA, Kanniyakumari District"></div><span class="pdot"></span>
+<div class="pi"><small>Knowledge and Ecosystem Partner</small><img src="startuptn.jpg" alt="StartupTN, Government of Tamil Nadu"></div><span class="pdot"></span>
+<div class="pi yi"><small>Ecosystem Partner</small><img src="yi.png" alt="Yi Kanniyakumari"></div><span class="pdot"></span>
+<div class="pi"><small>Hosted by</small><img src="district.png" alt=""></div><span class="pdot"></span>
+<div class="pi"><small>Knowledge and Ecosystem Partner</small><img src="startuptn.jpg" alt=""></div><span class="pdot"></span>
+<div class="pi yi"><small>Ecosystem Partner</small><img src="yi.png" alt=""></div><span class="pdot"></span>
+</div></div>
+</section>
+
+<style>
+.why .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.pts{display:grid;gap:18px;margin-top:28px}
+.pt{display:grid;grid-template-columns:44px 1fr;gap:14px}.pt svg{width:44px;height:44px}
+.pt h3{font-size:19px;margin-bottom:4px}.pt p{color:var(--soft)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:14px;align-content:start}
+.fig2{background:var(--green2);border-radius:20px;padding:20px}
+.fig2 b{display:block;font:800 clamp(32px,4vw,44px)/1 Outfit;color:var(--green)}
+:root[data-theme=dark] .fig2 b{color:#5fd3a6}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .fig2 b{color:#5fd3a6}}
+.fig2 span{font-size:15px;color:var(--soft)}
+.src{font-size:13px;color:var(--soft);margin-top:14px}
+@media(max-width:820px){.why .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band why" id="why"><div class="wrap">
+<div>
+<h2>A national summit, held at the tip of India</h2>
+<p class="lead">India has new rules for waste. What decides whether they work is how households, towns, villages, institutions and businesses behave every day. ReFuture brings the country's policy makers, practitioners, innovators, NGOs and citizens to Kanniyakumari to learn what works, see it demonstrated, and take it home.</p>
+<div class="pts">
+<div class="pt"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="9" y="12" width="26" height="28" rx="4" fill="#08835e"/><rect x="6" y="7" width="32" height="6" rx="3" fill="#127fa6"/><path d="M16 19v15M22 19v15M28 19v15" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg><div><h3>New rules are in force</h3><p>The Solid Waste Management Rules, 2026 came into effect on 1 April 2026 and make four-stream segregation at source – wet, dry, sanitary and special-care waste – mandatory for urban and rural local bodies.</p></div></div>
+<div class="pt"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="14" r="7" fill="#e8901f"/><path d="M8 40c1-9 7-14 14-14s13 5 14 14z" fill="#127fa6"/></svg><div><h3>Behaviour decides the result</h3><p>Bins, trucks and plants exist in many places; cleaner streets and coasts follow only when people change habits. Every session asks what people must do differently.</p></div></div>
+<div class="pt"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M4 30c6-6 12 6 18 0s12 6 18 0v10H4z" fill="#127fa6"/><path d="M4 36c6-5 12 5 18 0s12 5 18 0v6H4z" fill="#08835e"/><circle cx="22" cy="14" r="8" fill="#e8901f"/></svg><div><h3>A living demonstration</h3><p>Kanniyakumari's villages, coast and enterprises become the summit's field classroom, and the district's 9 blocks commit to 60–90 day action plans in front of a national audience.</p></div></div>
+</div>
+<p class="src">Source: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246814">Press Information Bureau, Ministry of Environment, Forest and Climate Change, 30 March 2026</a></p>
+</div>
+<div class="figs">
+<div class="fig2"><b>3 days</b><span>Two summit days and a day of field action</span></div>
+<div class="fig2"><b>500+</b><span>Delegates a day from across India</span></div>
+<div class="fig2"><b>30+</b><span>Speakers, storytellers and demo teams</span></div>
+<div class="fig2"><b>30</b><span>Expo stalls in three theme zones</span></div>
+<div class="fig2"><b>8</b><span>Competitions for startups, students and artists</span></div>
+<div class="fig2"><b>9</b><span>Block action plans signed by the host district</span></div>
+</div>
+</div></section>
+
+<style>
+.obj{background:var(--green2)}
+.themes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+.th{border-radius:22px;padding:24px;color:#fff;display:flex;flex-direction:column;gap:10px;min-height:220px}
+.th svg{width:52px;height:52px}.th p{color:#f1fbf7;font-size:15px}
+.olist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 28px;margin:34px 0 0;padding:0;list-style:none;counter-reset:o}
+.olist li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 18px 58px;position:relative;counter-increment:o}
+.olist li::before{content:counter(o);position:absolute;left:18px;top:16px;width:28px;height:28px;border-radius:50%;background:var(--sun);color:#1d1203;font:700 15px/28px Outfit;text-align:center}
+@media(max-width:900px){.themes{grid-template-columns:repeat(2,minmax(0,1fr))}.olist{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.themes,.olist{grid-template-columns:1fr}}
+</style>
+<section class="band obj" id="objectives"><div class="wrap">
+<h2>Four themes, one loop</h2>
+<p class="lead">Every session, competition and stall sits in one of four connected themes, and all of them end in the same question: what will people do differently tomorrow?</p>
+<div class="themes">
+<div class="th" style="background:#076b4d"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M10 40l20-28 4 3-20 28z" fill="#fff"/><path d="M8 42c4-6 10-6 14 0z" fill="#e8901f"/><circle cx="38" cy="12" r="3" fill="#fff"/><circle cx="44" cy="20" r="2" fill="#fff"/></svg><h3>Cleanliness</h3><p>Clean streets, markets, beaches, pilgrim centres and water bodies, kept clean all year.</p></div>
+<div class="th" style="background:#0f6c8f"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M26 6c8 11 14 18 14 26a14 14 0 0 1-28 0c0-8 6-15 14-26z" fill="#fff"/><path d="M20 32a6 6 0 0 0 6 6" stroke="#0f6c8f" stroke-width="3" fill="none" stroke-linecap="round"/></svg><h3>Sanitation</h3><p>Toilets that stay usable, safe faecal sludge and liquid waste management, and dignity for sanitation workers.</p></div>
+<div class="th" style="background:#14408e"><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="6" y="18" width="9" height="26" rx="2" fill="#5fd3a6"/><rect x="17" y="18" width="9" height="26" rx="2" fill="#56c0e3"/><rect x="28" y="18" width="9" height="26" rx="2" fill="#ffd35c"/><rect x="39" y="18" width="9" height="26" rx="2" fill="#ff9e9e"/><rect x="5" y="12" width="44" height="5" rx="2" fill="#fff"/></svg><h3>Waste management</h3><p>Four-stream segregation at source, collection, composting and resource recovery that works.</p></div>
+<div class="th" style="background:#b8661a"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M26 8a18 18 0 1 1-17 12" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M4 14l6 9 8-7z" fill="#fff"/></svg><h3>Circular economy</h3><p>Coir, plastics, fishing nets, e-waste and textiles turned into products, jobs and enterprise.</p></div>
+</div>
+<ol class="olist">
+<li>Inspire lasting behaviour change in citizens, institutions and officials</li>
+<li>Share what works across India, through case studies, stories and live demos</li>
+<li>Connect startups and innovators with local bodies, industry and investors</li>
+<li>Help panchayats and towns put the SWM Rules, 2026 into practice</li>
+<li>Grow green livelihoods for women's self-help groups and young people</li>
+<li>Turn the summit into signed action: 9 block plans with 90-day reviews</li>
+</ol>
+</div></section>
+
+<style>
+.days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.day{border:1px solid var(--line);background:var(--card);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.day header{padding:20px 22px;color:#fff}.day header small{display:block;font-size:14px;opacity:.85}.day header h3{font-size:24px;margin-top:4px}
+.day ul{margin:0;padding:18px 22px 22px 40px;display:grid;gap:8px}
+.formats{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.formats span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;background:var(--card)}
+@media(max-width:900px){.days{grid-template-columns:1fr}}
+</style>
+<section class="band" id="programme"><div class="wrap">
+<h2>Programme at a glance</h2>
+<p class="lead">The main stage changes pace every 10–40 minutes. Talks are mixed with stories, live demonstrations, case studies, pitches and films, with culture on stage every evening.</p>
+<div class="days">
+<article class="day"><header style="background:#076b4d"><small>Day 1 · Thursday 28 January 2027</small><h3>Clean India: from awareness to habit</h3></header><ul><li>Inauguration and national keynote</li><li>“SWM Rules, 2026 Decoded” knowledge briefing</li><li>Panels on segregation, sanitation and behaviour</li><li>ReFuture Stories from sanitation workers and women's self-help groups</li><li>Live demos and best-practice case studies</li><li>Startup pitches (round 1), drawing contest, Green Art</li><li>Evening cultural competitions, 17:20–18:30</li></ul></article>
+<article class="day"><header style="background:#0f6c8f"><small>Day 2 · Friday 29 January 2027</small><h3>Circular India: from waste to worth</h3></header><ul><li>Keynote and “EPR and Plastic Credits Explained”</li><li>Panels on India's best models, plastics and fishing nets, and funding</li><li>Stories, live demos and case studies</li><li>Idea presentations by school and college students</li><li>Top 5 startup pitches on the main stage</li><li>Awards for all competitions</li><li>Evening cultural competitions, 17:20–18:30</li></ul></article>
+<article class="day"><header style="background:#b8661a"><small>Day 3 · Saturday 30 January 2027</small><h3>EcoWarriors in Action</h3></header><ul><li>Field study on three routes: rural waste and sanitation, coast and tourism, circular enterprises</li><li>Action Planning Studio for Kanniyakumari's 9 blocks</li><li>Block presentations</li><li>Valedictory and the Kumari Clean and Green Declaration</li><li>Open to block teams and invited delegates</li></ul></article>
+</div>
+<div class="formats" aria-label="Session formats"><span>Keynotes</span><span>Knowledge briefings</span><span>Panel discussions</span><span>Fireside chats</span><span>ReFuture Stories</span><span>Live demos</span><span>Case-study spotlights</span><span>Startup pitches</span><span>Masterclasses</span><span>Roundtables</span><span>Films and reels</span><span>Evening culturals</span></div>
+<p class="src">Detailed agenda and speakers will be announced closer to the summit.</p>
+</div></section>
+
+<style>
+.comp{background:#0b3b47;color:#eaf6f8}
+.comp .lead{color:#b9d9df}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.cc{background:#0f4b5a;border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.cc h3{font-size:23px;color:#fff}.cc p{color:#cfe6ea}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{background:#155f71;border-radius:999px;padding:6px 12px;font-size:14px;color:#fff}
+.cc .btn{margin-top:auto;align-self:flex-start}
+@media(max-width:900px){.cgrid{grid-template-columns:1fr}}
+</style>
+<section class="band comp" id="compete"><div class="wrap">
+<h2>Compete at ReFuture</h2>
+<p class="lead">Eight competitions, one set of themes: cleanliness, sanitation, waste management and circular economy. Winners are recognised on the main stage on 29 January.</p>
+<div class="cgrid">
+<article class="cc"><h3>Startup pitches</h3><p>The ReFuture Shark Tank: startups pitch working solutions to a panel of investors, industry leaders, incubators and officials. The top five pitch again on the main stage.</p><div class="tags"><span>Waste management</span><span>Cleanliness and sanitation</span><span>Circular economy</span></div><a class="btn sun" href="#register" data-tab="pitch">Apply to pitch</a></article>
+<article class="cc"><h3>Idea presentations</h3><p>Students present a practical idea for a cleaner, more circular community, in teams of up to three, to a jury of experts.</p><div class="tags"><span>School students</span><span>College students</span></div><a class="btn sun" href="#register" data-tab="idea">Submit an idea</a></article>
+<article class="cc"><h3>Cultural competitions</h3><p>Carry the message through art. Stage events run in the Cultural Arena in the evenings; films and reels are submitted online and the best are screened on the main stage.</p><div class="tags"><span>Mime</span><span>Folk dance</span><span>Therukoothu</span><span>Oyilattam</span><span>Short film</span><span>Reels</span></div><a class="btn sun" href="#register" data-tab="culture">Register a team</a></article>
+</div>
+</div></section>
+
+<style>
+.expo .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.zones{display:grid;gap:12px}
+.zone{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:18px;padding:16px 18px}
+.stalls{display:grid;grid-template-columns:repeat(10,14px);gap:4px;grid-row:span 2}.stalls i{height:14px;border-radius:3px;background:var(--c)}
+.zone b{font-family:Outfit;font-size:19px}.zone span{color:var(--soft);font-size:15px}
+.spec{display:flex;flex-wrap:wrap;gap:10px 24px;margin:22px 0;color:var(--soft);font-size:15px}
+@media(max-width:820px){.expo .wrap{grid-template-columns:1fr}.stalls{grid-template-columns:repeat(5,14px)}}
+</style>
+<section class="band expo" id="expo"><div class="wrap">
+<div><h2>ReFuture Expo</h2><p class="lead">Thirty stalls in three theme zones put working solutions in front of officials, panchayat leaders, industry and the public. Startups, companies, women's self-help groups, institutions, NGOs and government departments can apply.</p>
+<div class="spec"><span>Standard stall: 3 × 3 m</span><span>Table, 2 chairs, lights, power point</span><span>Open both summit days</span><span>Exhibitor kit and main hall access for one representative</span><span>No PVC flex or single-use plastic</span></div>
+<a class="btn sun" href="#register" data-tab="expo">Apply for a stall</a></div>
+<div class="zones" id="zones"></div>
+</div></section>
+
+<style>
+.passes{background:var(--green2)}
+.ptable{margin-top:28px;overflow-x:auto;border-radius:20px;border:1px solid var(--line);background:var(--card)}
+.ptable table{border-collapse:collapse;width:100%;min-width:640px}
+.ptable th,.ptable td{padding:13px 16px;text-align:center;border-bottom:1px solid var(--line);font-size:15px}
+.ptable th:first-child,.ptable td:first-child{text-align:left}
+.ptable thead th{font-family:Outfit;font-size:17px}
+.y{color:var(--green);font-weight:700}.n{color:var(--soft)}
+:root[data-theme=dark] .y{color:#5fd3a6}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .y{color:#5fd3a6}}
+.note{margin-top:14px;font-size:15px;color:var(--soft)}
+</style>
+<section class="band passes" id="passes"><div class="wrap">
+<h2>Choose the right pass</h2>
+<p class="lead">Every attendee registers in advance and carries a QR badge. Visitor passes give the public a day at the expo and exhibitions.</p>
+<div class="ptable"><table>
+<thead><tr><th scope="col">Access</th><th scope="col">Delegate</th><th scope="col">Competition participant</th><th scope="col">Exhibitor</th><th scope="col">Visitor</th></tr></thead>
+<tbody id="pbody"></tbody>
+</table></div>
+<p class="note">Visitor passes do not include the main hall, sessions or the Cultural Arena. Speakers, VIP guests and special invitees receive invitations directly from the organisers.</p>
+</div></section>
+
+<style>
+.reg .wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.tabs{display:flex;flex-direction:column;gap:8px}
+.tabs button{all:unset;cursor:pointer;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-weight:600;min-height:48px;box-sizing:border-box}
+.tabs button small{display:block;font-weight:400;color:var(--soft);font-size:13px}
+.tabs button[aria-selected=true]{background:var(--green);color:#fff;border-color:var(--green)}.tabs button[aria-selected=true] small{color:#d9f2e8}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,32px)}
+.panel h3{font-size:26px}.panel>p{color:var(--soft);margin:6px 0 20px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.f{display:flex;flex-direction:column;gap:6px}.f.w{grid-column:1/-1}
+label{font-weight:600;font-size:15px}label i{color:#c2410c;font-style:normal}
+input,select,textarea{font:inherit;font-size:16px;padding:11px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:46px}
+textarea{min-height:110px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}.chk input{min-height:auto;margin-top:5px}
+.err{color:#c2410c;font-size:14px;min-height:0}
+.ok{border:2px solid var(--green);border-radius:16px;padding:20px;display:none;margin-top:18px}
+.ok h4{font:700 20px Outfit;margin:0 0 8px}.ok pre{white-space:pre-wrap;font:14px/1.5 Inter;background:var(--green2);padding:12px;border-radius:10px;margin:10px 0}
+.demo{font-size:13px;color:var(--soft);margin-top:14px}
+@media(max-width:820px){.reg .wrap{grid-template-columns:1fr}.tabs{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory}.tabs button{flex:none;scroll-snap-align:start}}
+@media(max-width:560px){.grid2{grid-template-columns:1fr}}
+</style>
+<section class="band reg" id="register"><div class="wrap">
+<div><h2>Register</h2><p class="lead" style="font-size:16px">Pick a registration type. Each form takes about three minutes.</p><div class="tabs" role="tablist" id="tabs" style="margin-top:18px"></div></div>
+<div class="panel" role="tabpanel" id="panel" aria-live="polite"></div>
+</div></section>
+
+<style>
+.venue .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+.vcard{background:var(--green);color:#fff;border-radius:24px;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:14px}
+.vcard h3{font-size:28px}.vcard p{color:#d9f2e8}.vcard .btn{align-self:flex-start;color:#fff}
+.travel{display:grid;gap:14px}.travel div{border-bottom:1px solid var(--line);padding-bottom:12px}.travel b{display:block;font-family:Outfit;font-size:18px}.travel span{color:var(--soft)}
+@media(max-width:820px){.venue .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band venue" id="venue"><div class="wrap">
+<div class="vcard"><h3>Rohini College of Engineering and Technology</h3><p>Anjugramam, Kanniyakumari District, Tamil Nadu</p><p>The main hall, the EcoLoop Lab for workshops and pitches, the Cultural Arena, the ReFuture Expo, the Green Zone and the Young Innovators' Gallery all sit on one campus.</p><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Rohini+College+of+Engineering+and+Technology+Anjugramam">Open in Google Maps</a></div>
+<div><h2>Getting there</h2><div class="travel" style="margin-top:20px">
+<div><b>By air</b><span>Thiruvananthapuram International Airport and Thoothukudi Airport are the nearest airports.</span></div>
+<div><b>By rail</b><span>Nagercoil Junction and Kanniyakumari railway station are the nearest stations.</span></div>
+<div><b>By road</b><span>Anjugramam lies on the road between Nagercoil and Kanniyakumari, with regular bus services.</span></div>
+<div><b>Stay</b><span>A list of hotels in Nagercoil and Kanniyakumari will be shared with registered delegates.</span></div>
+</div></div>
+</div></section>
+
+<style>
+.faq{background:var(--green2)}
+.qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:26px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+summary{cursor:pointer;font-weight:600;min-height:28px}details p{color:var(--soft);margin-top:10px}
+@media(max-width:820px){.qs{grid-template-columns:1fr}}
+</style>
+<section class="band faq" id="faq"><div class="wrap">
+<h2>Questions</h2>
+<div class="qs">
+<details><summary>Who can register as a delegate?</summary><p>Government officials, panchayat and municipal representatives, practitioners, NGOs, industry, researchers, students and citizens from anywhere in India. Registrations are confirmed by the organisers.</p></details>
+<details><summary>What does a visitor pass include?</summary><p>Entry to the ReFuture Expo, the Green Zone and the Young Innovators' Gallery. It does not include the main hall, sessions or the Cultural Arena.</p></details>
+<details><summary>Can school students take part?</summary><p>Yes. School students can enter the idea presentations and cultural competitions, and schools can bring exhibits to the students' gallery.</p></details>
+<details><summary>How are startups selected to pitch?</summary><p>Applications are screened on the problem solved, a working product or prototype, relevance to the themes and ability to scale. Shortlisted startups are informed by email.</p></details>
+<details><summary>Can one team enter more than one competition?</summary><p>Yes, with a separate registration for each competition.</p></details>
+<details><summary>Will participants receive certificates?</summary><p>Delegates, competition participants and exhibitors receive e-certificates after the summit.</p></details>
+</div>
+</div></section>
+
+<style>
+.foot{background:#062b24;color:#cfe8df}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:28px}
+.foot h2{color:#fff;font-size:clamp(26px,3vw,36px)}.foot a{color:#fff}
+.foot .small{font-size:14px;color:#9cc4b8;margin-top:28px;grid-column:1/-1;border-top:1px solid #1c4a40;padding-top:18px}
+@media(max-width:820px){.foot .wrap{grid-template-columns:1fr}}
+</style>
+<footer class="band foot"><div class="wrap">
+<div><h2>See you in Kanniyakumari, 28–30 January 2027</h2><p style="margin:16px 0 22px">Register early: seats in the main hall are limited.</p><a class="btn sun" href="#register" data-tab="delegate">Register now</a></div>
+<div><img src="district.png" alt="Kanniyakumari District" style="background:#fff;border-radius:12px;padding:6px 10px;height:64px;width:auto;margin-bottom:14px"><b style="color:#fff">Hosted by</b><p style="margin-top:8px">District Rural Development Agency (DRDA), Kanniyakumari, Kanniyakumari District Administration</p><p style="margin-top:12px">Knowledge and Ecosystem Partner: StartupTN</p><p>Ecosystem Partner: Yi Kanniyakumari</p></div>
+<div><b style="color:#fff">Summit secretariat</b><p style="margin-top:8px">Email: <a href="mailto:communications.refuture@gmail.com">communications.refuture@gmail.com</a></p><p style="margin-top:12px">Venue: Rohini College of Engineering and Technology, Anjugramam</p></div>
+<p class="small">Registration forms are not yet connected to a registration system.</p>
+</div></footer>
+
+<script>
+{
+const ZONES=[["Waste management","Collection, segregation, composting, recycling","#076b4d"],["Cleanliness and sanitation","Toilets, faecal sludge, cleaning equipment, hygiene","#0f6c8f"],["Circular economy","Coir, plastics, nets, repair, upcycled products","#b8661a"]];
+document.getElementById('zones').innerHTML=ZONES.map(z=>`<div class="zone"><div class="stalls" style="--c:${z[2]}" aria-hidden="true">${'<i></i>'.repeat(10)}</div><b>${z[0]} · 10 stalls</b><span>${z[1]}</span></div>`).join('');
+
+const PASS=[["Main hall sessions",1,1,"One representative",0],["Workshops and masterclasses",1,0,0,0],["Cultural Arena",1,1,1,0],["ReFuture Expo",1,1,1,1],["Green Zone and students' gallery",1,1,1,1],["Conference kit",1,0,"Exhibitor kit",0],["Refreshments",1,1,1,0],["E-certificate",1,1,1,0]];
+document.getElementById('pbody').innerHTML=PASS.map(r=>`<tr><th scope="row">${r[0]}</th>${r.slice(1).map(v=>v?`<td class="y">${v===1?'Included':v}</td>`:'<td class="n">Not included</td>').join('')}</tr>`).join('');
+
+const T=['Cleanliness','Sanitation','Waste management','Circular economy'];
+const base=[{id:'name',l:'Full name',r:1},{id:'email',l:'Email',t:'email',r:1},{id:'phone',l:'Mobile number',t:'tel',r:1}];
+const F={
+delegate:{tab:'Delegate',sub:'Main hall, workshops, culturals',title:'Delegate registration',intro:'For officials, practitioners, NGOs, industry, researchers, students and citizens from across India.',f:[...base,{id:'org',l:'Organisation',r:1},{id:'role',l:'Designation'},{id:'cat',l:'Category',r:1,o:['Government official','Panchayat or municipal representative','NGO or civil society','Industry or CSR','Academia or research','Startup','Student','Media','Citizen']},{id:'state',l:'State',r:1},{id:'district',l:'District'},{id:'days',l:'Days attending',r:1,c:['28 Jan','29 Jan','30 Jan (field study, on invitation)']}]},
+pitch:{tab:'Startup pitch',sub:'ReFuture Shark Tank',title:'Startup pitch application',intro:'For startups with a working product or prototype in one of the three tracks.',f:[{id:'startup',l:'Startup name',r:1},...base,{id:'track',l:'Track',r:1,o:['Waste management','Cleanliness and sanitation','Circular economy']},{id:'stage',l:'Stage',r:1,o:['Prototype','Pilot with users','Revenue']},{id:'dpiit',l:'DPIIT recognised?',o:['Yes','No','Applied']},{id:'city',l:'City and state',r:1},{id:'web',l:'Website or demo link',t:'url'},{id:'sol',l:'Problem you solve and how (up to 100 words)',w:1,ta:1,r:1},{id:'deck',l:'Pitch deck link',t:'url',w:1}]},
+idea:{tab:'Idea presentation',sub:'School and college students',title:'Idea presentation entry',intro:'Teams of up to three students. One entry per team.',f:[{id:'level',l:'Category',r:1,o:['School (Classes 6–12)','College']},{id:'inst',l:'School or college',r:1},{id:'name',l:'Team lead name',r:1},{id:'email',l:'Email',t:'email',r:1},{id:'phone',l:'Mobile number (or teacher\'s)',t:'tel',r:1},{id:'size',l:'Team size',r:1,o:['1','2','3']},{id:'theme',l:'Theme',r:1,o:T},{id:'ititle',l:'Idea title',r:1},{id:'sum',l:'Your idea in brief (up to 150 words)',w:1,ta:1,r:1}]},
+culture:{tab:'Cultural competition',sub:'Stage events, films and reels',title:'Cultural competition registration',intro:'Stage events are performed in the Cultural Arena; short films and reels are submitted as links.',f:[{id:'event',l:'Competition',r:1,o:['Mime','Folk dance','Therukoothu','Oyilattam','Short film','Reels']},{id:'team',l:'Team or participant name',r:1},{id:'level',l:'Category',r:1,o:['School','College','Open']},{id:'inst',l:'Institution or group'},...base.map(x=>({...x,l:x.id=='name'?'Contact person':x.l})),{id:'members',l:'Number of performers',t:'number'},{id:'theme',l:'Theme',r:1,o:T},{id:'link',l:'Film or reel link (films and reels only)',t:'url',w:1}]},
+expo:{tab:'Expo stall',sub:'30 stalls, 3 zones',title:'Expo stall application',intro:'Standard stall 3 × 3 m with table, two chairs, lights and a power point. Allocation is by zone and selection.',f:[{id:'org',l:'Organisation',r:1},...base.map(x=>({...x,l:x.id=='name'?'Contact person':x.l})),{id:'type',l:'Exhibitor type',r:1,o:['Startup','Company','Women\'s self-help group','Government department','Institution','NGO']},{id:'zone',l:'Preferred zone',r:1,o:['Waste management','Cleanliness and sanitation','Circular economy']},{id:'power',l:'Extra power for live demo?',o:['No','Yes, up to 15 A']},{id:'show',l:'What you will display (up to 80 words)',w:1,ta:1,r:1}]},
+visitor:{tab:'Visitor pass',sub:'Expo and exhibitions only',title:'Visitor pass',intro:'Free entry to the expo, Green Zone and students\' gallery. No access to the main hall, sessions or the Cultural Arena.',f:[...base,{id:'date',l:'Day of visit',r:1,o:['Thursday 28 January','Friday 29 January']},{id:'group',l:'People in your group',t:'number',r:1},{id:'kind',l:'Visiting as',o:['Individual or family','School group','College group','Other group']}]}
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tabs=document.getElementById('tabs'),panel=document.getElementById('panel');
+let cur='delegate';
+tabs.innerHTML=Object.entries(F).map(([k,v])=>`<button role="tab" id="t-${k}" data-k="${k}">${v.tab}<small>${v.sub}</small></button>`).join('');
+function field(x,k){const id=`${k}-${x.id}`,req=x.r?' required':'',lab=`<label for="${id}">${x.l}${x.r?' <i>*</i>':''}</label>`;
+ let c;
+ if(x.o)c=`<select id="${id}" name="${x.id}"${req}><option value="">Select</option>${x.o.map(o=>`<option>${o}</option>`).join('')}</select>`;
+ else if(x.c)return `<fieldset class="f w" style="border:0;padding:0;margin:0"><legend style="font-weight:600;font-size:15px;margin-bottom:6px">${x.l}${x.r?' <i style="color:#c2410c;font-style:normal">*</i>':''}</legend>${x.c.map((o,i)=>`<label class="chk"><input type="checkbox" name="${x.id}" value="${o}" id="${id}-${i}">${o}</label>`).join('')}</fieldset>`;
+ else if(x.ta)c=`<textarea id="${id}" name="${x.id}"${req}></textarea>`;
+ else c=`<input id="${id}" name="${x.id}" type="${x.t||'text'}"${x.t=='number'?' min="1"':''}${req}>`;
+ return `<div class="f${x.w?' w':''}">${lab}${c}</div>`}
+function show(k){cur=k;const v=F[k];
+ tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k==k));
+ panel.setAttribute('aria-labelledby','t-'+k);
+ panel.innerHTML=`<h3>${v.title}</h3><p>${v.intro}</p><form id="form" novalidate><div class="grid2">${v.f.map(x=>field(x,k)).join('')}<label class="chk w f" style="grid-column:1/-1"><input type="checkbox" id="${k}-consent" required> I agree that my details may be used to process this registration and to contact me about the summit.</label></div><p class="err" id="err" role="alert"></p><button class="btn sun" type="submit" style="margin-top:10px">Submit ${v.tab.toLowerCase()}</button></form><div class="ok" id="ok"></div><p class="demo">Website template: forms check your entries but are not yet connected to a registration system.</p>`;
+ document.getElementById('form').addEventListener('submit',submit)}
+function submit(e){e.preventDefault();const f=e.target,v=F[cur],err=document.getElementById('err');
+ const miss=[...f.querySelectorAll('[required]')].filter(i=>i.type=='checkbox'?!i.checked:!i.value.trim());
+ const bad=[...f.querySelectorAll('input[type=email],input[type=url]')].filter(i=>i.value&&!i.checkValidity());
+ const ck=v.f.find(x=>x.c&&x.r);const noDay=ck&&!f.querySelector(`input[name=${ck.id}]:checked`);
+ f.querySelectorAll('[aria-invalid]').forEach(i=>i.removeAttribute('aria-invalid'));
+ [...miss,...bad].forEach(i=>i.setAttribute('aria-invalid','true'));
+ if(miss.length||bad.length||noDay){err.textContent=miss.length||noDay?'Please fill in the fields marked with *.':'Please check the email or link format.';(miss[0]||bad[0]||f.querySelector('input[type=checkbox]')).focus();return}
+ err.textContent='';const d=new FormData(f),lines=[`${v.title} – Kanniyakumari ReFuture Summit 2027`];
+ v.f.forEach(x=>{const val=x.c?d.getAll(x.id).join(', '):d.get(x.id);if(val)lines.push(`${x.l}: ${val}`)});
+ const ok=document.getElementById('ok');ok.style.display='block';
+ ok.innerHTML=`<h4>Entry checked</h4><p>All required details are filled in. Once this template is connected to the organisers' registration system, this step will send the registration and email a confirmation.</p><pre>${esc(lines.join('\n'))}</pre><button class="btn line" type="button" id="cp">Copy details</button>`;
+ document.getElementById('cp').addEventListener('click',async ev=>{try{await navigator.clipboard.writeText(lines.join('\n'));ev.target.textContent='Copied'}catch(x){ev.target.textContent='Copy not allowed here'}});
+ ok.scrollIntoView({block:'nearest'})}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.k)});
+tabs.addEventListener('keydown',e=>{if(!['ArrowDown','ArrowUp','ArrowLeft','ArrowRight'].includes(e.key))return;const ks=Object.keys(F),i=ks.indexOf(cur),n=ks[(i+(e.key=='ArrowDown'||e.key=='ArrowRight'?1:ks.length-1))%ks.length];show(n);document.getElementById('t-'+n).focus();e.preventDefault()});
+document.querySelectorAll('[data-tab]').forEach(a=>a.addEventListener('click',()=>show(a.dataset.tab)));
+show('delegate');
+const pt=document.getElementById('ptrack');const cl=pt.firstElementChild.cloneNode(true);cl.setAttribute('aria-hidden','true');cl.querySelectorAll('img').forEach(i=>i.alt='');pt.appendChild(cl);
+
+
+const target=new Date('2027-01-28T09:00:00+05:30').getTime();
+const el=['cd','ch','cm','cs'].map(id=>document.getElementById(id));
+function tick(){let s=Math.max(0,Math.floor((target-Date.now())/1000));const v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60];el.forEach((e,i)=>e.textContent=i?String(v[i]).padStart(2,'0'):v[i])}
+tick();setInterval(tick,1000);
+}
+</script>
+</body>
+</html>
