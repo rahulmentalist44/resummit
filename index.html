@@ -373,6 +373,7 @@ textarea{min-height:110px;resize:vertical}
 .ok h4{font:700 20px Outfit;margin:0 0 8px}.ok pre{white-space:pre-wrap;font:14px/1.5 Inter;background:var(--green2);padding:12px;border-radius:10px;margin:10px 0}
 .demo{font-size:13px;color:var(--soft);margin-top:14px}
 .tg{font-size:13px;font-weight:700;color:var(--soft);margin:10px 2px 0}.tg:first-child{margin-top:0}
+.fsec{grid-column:1/-1;display:flex;flex-direction:column;gap:4px;border-top:1px solid var(--line);padding-top:16px;margin-top:4px}.fsec b{font-family:Outfit;font-size:18px}.fsec span{font-size:14px;color:var(--soft)}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .ok .code{font-family:Outfit;font-size:22px;letter-spacing:.02em}
 .btn:disabled{opacity:.6;cursor:wait}
@@ -415,6 +416,7 @@ summary{cursor:pointer;font-weight:600;min-height:28px}details p{color:var(--sof
 <details><summary>Who can register as a delegate?</summary><p>Government officials, panchayat and municipal representatives, practitioners, NGOs, industry, researchers, students and citizens from anywhere in India.</p></details>
 <details><summary>What does a visitor pass include?</summary><p>Entry to the ReFuture Expo, the Green Zone and the students' gallery. It does not include the Summit Hall, sessions, the Competition Hall or the Workshop Hall.</p></details>
 <details><summary>How is TOP 12 different from the startup pitches?</summary><p>TOP 12 selects twelve innovations from startups, industries and innovators to present talks and demos in the Summit Hall. Startup pitches are Shark Tank-style pitches in the Competition Hall on Day 2; the best 10 pitch again on the main stage.</p></details>
+<details><summary>Is the venue accessible?</summary><p>Yes. Competitions are held on the first floor and hands-on workshops on the second floor, so every registration form asks whether you need wheelchair assistance or other support. Our volunteers will meet you and help you reach your hall.</p></details>
 <details><summary>Are meals included?</summary><p>Delegate passes include tea and refreshments. Meals are available at subsidised prices from hygienic food stalls on the campus, open to everyone.</p></details>
 <details><summary>Can school students take part?</summary><p>Yes: idea presentations, cultural competitions, the Model United Nations on Day 1, reels and short films, and the pre-summit activities.</p></details>
 <details><summary>Can one team enter more than one competition?</summary><p>Yes, with a separate registration for each. Each entry gets its own submission code.</p></details>
@@ -466,13 +468,19 @@ mun:{kind:'code',qr:1,tab:'Model United Nations',sub:'School Day 1 · College Da
 expo:{kind:'code',codeName:'application code',tab:'Expo stall',sub:'30 stalls',title:'Expo stall application',intro:'Standard stall 3 × 3 m with table, two chairs, lights and a power point. Allocation is by selection; allotted exhibitors receive their passes by email.',f:[{id:'org',l:'Organisation',r:1},...contact,{id:'type',l:'Exhibitor type',r:1,o:['Startup','Company','MSME','Women\'s self-help group','Government department','Institution','NGO']},{id:'zone',l:'Stall type',r:1,o:['Demonstration','Eco products','Startup','Other']},{id:'power',l:'Extra power for live demo?',o:['No','Yes, up to 15 A']},{id:'show',l:'What you will display (up to 80 words)',w:1,ta:1,r:1}]},
 pre:{kind:'code',tab:'Cleanathon and more',sub:'Cleanathon, photography, art',title:'Kumari Cleanathon 2027 and other pre-summit events',intro:'Dates will be announced. Register now and we will email you the details. Cleanathon teams have three members.',f:[{id:'act',l:'Event',r:1,o:['Kumari Cleanathon 2027 (team of three)','Photography competition','Art from waste']},{id:'name',l:'Name, team or institution',r:1},{id:'email',l:'Email',t:'email',r:1},{id:'phone',l:'Mobile number',t:'tel',r:1},{id:'pcat',l:'Category',r:1,o:['School students','College students','General public']},{id:'members',l:'Cleanathon team members (names of all three)',w:1},{id:'note',l:'Anything we should know',w:1,ta:1}]}
 };
+/* Accessibility questions on every form: competitions are on the first floor, workshops on the second */
+const ACC=team=>[{h:'Accessibility',note:'The Competition Arena is on the first floor and the Hands-on Workshop Arena on the second floor. Tell us what you need and our volunteers will assist you.'},
+{id:'pwd',l:team?'Is anyone in this registration a person with a disability?':'Are you a person with a disability?',r:1,o:['No','Yes','Prefer not to say']},
+{id:'wheel',l:team?'Does anyone need wheelchair assistance at the venue?':'Do you need wheelchair assistance at the venue?',r:1,o:['No','Yes']},
+{id:'access',l:'Any other access needs (for example ramp, sign language, seating near the exit)',w:1}];
+Object.entries(F).forEach(([k,v])=>{v.f=v.f.concat(ACC(!['delegate','mun'].includes(k)))});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tabs=document.getElementById('tabs'),panel=document.getElementById('panel');
 const ORDER=G.flatMap(g=>g[1]);
 let cur='delegate';
 tabs.innerHTML=G.map(([g,ks])=>`<p class="tg" role="presentation">${g}</p>`+ks.map(k=>`<button role="tab" id="t-${k}" data-k="${k}">${F[k].tab}<small>${F[k].sub}</small></button>`).join('')).join('');
 document.getElementById('regnote').textContent=REG_ENDPOINT?'Registrations are saved by the summit secretariat and confirmed by email.':'Preview: registration forms are not yet connected.';
-function field(x,k){const id=`${k}-${x.id}`,req=x.r?' required':'',lab=`<label for="${id}">${x.l}${x.r?' <i>*</i>':''}</label>`;
+function field(x,k){if(x.h)return `<div class="fsec"><b>${x.h}</b><span>${x.note}</span></div>`;const id=`${k}-${x.id}`,req=x.r?' required':'',lab=`<label for="${id}">${x.l}${x.r?' <i>*</i>':''}</label>`;
  let c;
  if(x.o)c=`<select id="${id}" name="${x.id}"${req}><option value="">Select</option>${x.o.map(o=>`<option>${o}</option>`).join('')}</select>`;
  else if(x.c)return `<fieldset class="f w" style="border:0;padding:0;margin:0"><legend style="font-weight:600;font-size:15px;margin-bottom:6px">${x.l}${x.r?' <i style="color:#c2410c;font-style:normal">*</i>':''}</legend>${x.c.map((o,i)=>`<label class="chk"><input type="checkbox" name="${x.id}" value="${o}" id="${id}-${i}">${o}</label>`).join('')}</fieldset>`;
@@ -493,7 +501,7 @@ async function submit(e){e.preventDefault();const f=e.target,v=F[cur],k=cur,err=
  [...miss,...bad].forEach(i=>i.setAttribute('aria-invalid','true'));
  if(miss.length||bad.length||noDay){err.textContent=miss.length||noDay?'Please fill in the fields marked with *.':'Please check the email or link format. Links must start with https://';(miss[0]||bad[0]||f.querySelector('input[type=checkbox]')).focus();return}
  err.textContent='';const d=new FormData(f);
- const fields=v.f.map(x=>({k:x.id,l:x.l,v:x.c?d.getAll(x.id).join(', '):String(d.get(x.id)||'').trim()}));
+ const fields=v.f.filter(x=>!x.h).map(x=>({k:x.id,l:x.l,v:x.c?d.getAll(x.id).join(', '):String(d.get(x.id)||'').trim()}));
  const ok=document.getElementById('ok');
  if(!REG_ENDPOINT){ok.style.display='block';ok.innerHTML=`<h4>Entry checked</h4><p>All required details are filled in. When live registration is switched on, this step saves the entry and emails ${v.kind=='pass'?'an entry QR code':'a submission code'}.</p><pre>${esc(fields.filter(x=>x.v).map(x=>x.l+': '+x.v).join('\n'))}</pre>`;ok.focus();return}
  sb.disabled=true;sb.textContent='Sending…';
