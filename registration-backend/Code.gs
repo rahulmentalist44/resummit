@@ -31,9 +31,9 @@ const FORMS = {
   top12:    { tab: 'TOP 12 Innovations',   code: 'T12', kind: 'code', label: 'TOP 12 Call for Innovations' },
   film:     { tab: 'Reels and Films',      code: 'FLM', kind: 'code', label: 'Reels and Short Film Competition' },
   pitch:    { tab: 'Startup Pitches',      code: 'PIT', kind: 'code', label: 'Startup pitch' },
-  idea:     { tab: 'Idea Presentations',   code: 'IDE', kind: 'code', label: 'Idea presentation' },
-  culture:  { tab: 'Cultural Competitions',code: 'CUL', kind: 'code', label: 'Cultural competition' },
-  mun:      { tab: 'MUN',                  code: 'MUN', kind: 'code', label: 'Model United Nations' },
+  idea:     { tab: 'Idea Presentations',   code: 'IDE', kind: 'code', qr: true, label: 'Idea presentation' },
+  culture:  { tab: 'Cultural Competitions',code: 'CUL', kind: 'code', qr: true, label: 'Cultural competition' },
+  mun:      { tab: 'MUN',                  code: 'MUN', kind: 'code', qr: true, label: 'Model United Nations' },
   expo:     { tab: 'Expo Stalls',          code: 'EXP', kind: 'code', label: 'Expo stall application', codeName: 'application code' },
   pre:      { tab: 'Pre-summit Activities',code: 'PRE', kind: 'code', label: 'Pre-summit activity' }
 };
@@ -104,12 +104,12 @@ function sendConfirmation(form, id, name, email, fields) {
       .map(f => `<tr><td style="padding:6px 12px 6px 0;color:#5c6a67;vertical-align:top">${esc(f.l)}</td><td style="padding:6px 0;color:#0c2b27">${esc(f.v)}</td></tr>`).join('');
     const inline = {};
     let qrHtml = '';
-    if (isPass) {
+    if (isPass || form.qr) {
       const qr = qrBlob(id);
       if (qr) {
         inline.qr = qr;
         qrHtml = `<div style="text-align:center;margin:18px 0"><img src="cid:qr" alt="Entry QR code ${esc(id)}" width="240" height="240" style="display:inline-block"></div>
-<p style="text-align:center;color:#5c6a67;font-size:14px;margin:0 0 10px">Show this QR code at the registration desk. Please carry a photo ID.</p>`;
+<p style="text-align:center;color:#5c6a67;font-size:14px;margin:0 0 10px">Show this QR code at the registration desk on the day. Please carry a photo ID (students: your school or college ID).</p>`;
       }
     }
     const intro = isPass
